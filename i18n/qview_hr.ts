@@ -57,7 +57,7 @@
     <message>
         <location filename="../src/actionmanager.cpp" line="660"/>
         <source>&amp;Quit</source>
-        <translation>&amp;Zatvori program</translation>
+        <translation>&amp;Zatvori aplikaciju</translation>
     </message>
     <message>
         <location filename="../src/actionmanager.cpp" line="664"/>
@@ -950,7 +950,7 @@ Nedostaje dozvola za pisanje ili je datoteka samo-za-čitanje.</translation>
     <message>
         <location filename="../src/qvoptionsdialog.ui" line="344"/>
         <source>Scrolling &amp;zooms</source>
-        <translation>&amp;Uvećanja klizanjem</translation>
+        <translation>Kli&amp;zanje zumira</translation>
     </message>
     <message>
         <location filename="../src/qvoptionsdialog.ui" line="367"/>
@@ -1142,7 +1142,7 @@ Nedostaje dozvola za pisanje ili je datoteka samo-za-čitanje.</translation>
     <message>
         <location filename="../src/qvoptionsdialog.ui" line="703"/>
         <source>Detect supported files in folder even if extension isn&apos;t recognized (may be slow with larger/network folders)</source>
-        <translation>Otkrivanje podržanih datoteka u mapi čak i ako se proširenje ne prepozna (može biti sporo s većim/mrežnim mapama)</translation>
+        <translation>Otkrij podržane datoteke u mapi čak i ako se proširenje ne prepozna (može biti sporo s većim/mrežnim mapama)</translation>
     </message>
     <message>
         <location filename="../src/qvoptionsdialog.ui" line="706"/>
@@ -1512,7 +1512,7 @@ Nedostaje dozvola za pisanje ili je datoteka samo-za-čitanje.</translation>
     <message>
         <location filename="../src/shortcutmanager.cpp" line="125"/>
         <source>Quit</source>
-        <translation>Zatvori program</translation>
+        <translation>Zatvori aplikaciju</translation>
     </message>
     <message>
         <location filename="../src/shortcutmanager.cpp" line="130"/>
